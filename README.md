@@ -1,4 +1,3 @@
-@'
 # Izanagi Telemetry
 
 Local codec benchmarking and telemetry pipeline for the `amaterasu_core` C++ compression engine. It wraps the compiled CLI binary, runs repeated benchmarks across a 4-file corpus, stores structured metrics in DuckDB, and generates summary reports.
