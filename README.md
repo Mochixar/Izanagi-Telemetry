@@ -25,4 +25,4 @@ Snapshot tracked in `baselines/baseline_12runs.csv` (`bad_exits = 0`):
 
 - Audit `amaterasu_core` source for a real decompression implementation and wire it into `bench_cli.cpp`.
 - Benchmark the corpus against standard codecs (`gzip` / `zstd`) for a true ratio-at-latency baseline.
-'@ | Set-Content -Path ".\README.md" -Encoding UTF8
+
