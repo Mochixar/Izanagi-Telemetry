@@ -1,0 +1,12 @@
+{"file": "random.bin", "repeat": 1, "raw_bytes": 65536, "comp_bytes": 65789, "ratio": 1.0038604736328125, "compress_ms": 306.056, "exit_code": 0, "decomp_exit_code": 0, "roundtrip_match": false}
+{"file": "random.bin", "repeat": 2, "raw_bytes": 65536, "comp_bytes": 65789, "ratio": 1.0038604736328125, "compress_ms": 31.049, "exit_code": 0, "decomp_exit_code": 0, "roundtrip_match": false}
+{"file": "random.bin", "repeat": 3, "raw_bytes": 65536, "comp_bytes": 65789, "ratio": 1.0038604736328125, "compress_ms": 31.113, "exit_code": 0, "decomp_exit_code": 0, "roundtrip_match": false}
+{"file": "sample.json", "repeat": 1, "raw_bytes": 42, "comp_bytes": 36, "ratio": 0.8571428571428571, "compress_ms": 33.063, "exit_code": 0, "decomp_exit_code": 0, "roundtrip_match": false}
+{"file": "sample.json", "repeat": 2, "raw_bytes": 42, "comp_bytes": 36, "ratio": 0.8571428571428571, "compress_ms": 48.912, "exit_code": 0, "decomp_exit_code": 0, "roundtrip_match": false}
+{"file": "sample.json", "repeat": 3, "raw_bytes": 42, "comp_bytes": 36, "ratio": 0.8571428571428571, "compress_ms": 206.335, "exit_code": 0, "decomp_exit_code": 0, "roundtrip_match": false}
+{"file": "sample.log", "repeat": 1, "raw_bytes": 94893, "comp_bytes": 54092, "ratio": 0.5700315091734901, "compress_ms": 58.56, "exit_code": 0, "decomp_exit_code": 0, "roundtrip_match": false}
+{"file": "sample.log", "repeat": 2, "raw_bytes": 94893, "comp_bytes": 54092, "ratio": 0.5700315091734901, "compress_ms": 37.487, "exit_code": 0, "decomp_exit_code": 0, "roundtrip_match": false}
+{"file": "sample.log", "repeat": 3, "raw_bytes": 94893, "comp_bytes": 54092, "ratio": 0.5700315091734901, "compress_ms": 39.721, "exit_code": 0, "decomp_exit_code": 0, "roundtrip_match": false}
+{"file": "sample.txt", "repeat": 1, "raw_bytes": 60000, "comp_bytes": 22679, "ratio": 0.37798333333333334, "compress_ms": 39.07, "exit_code": 0, "decomp_exit_code": 0, "roundtrip_match": false}
+{"file": "sample.txt", "repeat": 2, "raw_bytes": 60000, "comp_bytes": 22679, "ratio": 0.37798333333333334, "compress_ms": 30.732, "exit_code": 0, "decomp_exit_code": 0, "roundtrip_match": false}
+{"file": "sample.txt", "repeat": 3, "raw_bytes": 60000, "comp_bytes": 22679, "ratio": 0.37798333333333334, "compress_ms": 31.304, "exit_code": 0, "decomp_exit_code": 0, "roundtrip_match": false}

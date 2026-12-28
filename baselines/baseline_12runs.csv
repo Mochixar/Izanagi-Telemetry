@@ -1,0 +1,5 @@
+file,n_runs,avg_ratio,avg_ms,bad_exits,mismatches
+random.bin,3,1.0039,122.739,0,3
+sample.json,3,0.8571,96.103,0,3
+sample.log,3,0.57,45.256,0,3
+sample.txt,3,0.378,33.702,0,3

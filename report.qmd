@@ -1,0 +1,47 @@
+---
+title: "Amaterasu Core Telemetry"
+format: html
+---
+
+~~~{python}
+import duckdb
+import matplotlib.pyplot as plt
+
+con = duckdb.connect("data/duckdb/benchmark.duckdb", read_only=True)
+rows = con.sql(
+    """
+    SELECT
+        file,
+        COUNT(*) AS n_runs,
+        ROUND(AVG(ratio), 4) AS avg_ratio,
+        ROUND(AVG(compress_ms), 3) AS avg_ms,
+        SUM(CASE WHEN exit_code != 0 THEN 1 ELSE 0 END) AS bad_exits,
+        SUM(CASE WHEN NOT roundtrip_match THEN 1 ELSE 0 END) AS mismatches
+    FROM runs
+    GROUP BY file
+    ORDER BY file
+    """
+).fetchall()
+con.close()
+
+files = [r[0] for r in rows]
+ratios = [r[2] for r in rows]
+latencies = [r[3] for r in rows]
+total_mismatches = sum(r[5] for r in rows)
+
+print(f"Files: {len(rows)} | Total mismatches: {total_mismatches}")
+
+fig, axes = plt.subplots(1, 2, figsize=(9, 3.6))
+axes[0].bar(files, ratios)
+axes[0].set_title("Mean Compression Ratio")
+axes[0].set_ylabel("comp_bytes / raw_bytes")
+axes[0].tick_params(axis="x", rotation=20)
+
+axes[1].bar(files, latencies)
+axes[1].set_title("Mean Compress Latency")
+axes[1].set_ylabel("ms")
+axes[1].tick_params(axis="x", rotation=20)
+
+plt.tight_layout()
+plt.show()
+~~~

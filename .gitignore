@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.exe
+*.o
+*.obj
+data/raw/
+data/duckdb/*.duckdb*
+report.html
+report_files/
+.quarto/
